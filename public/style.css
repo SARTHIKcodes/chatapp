@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* MAIN CARD */
+  .container {
+    background: #ffffff;
+    width: 360px;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    text-align: center;
+  }
+  
+  /* TITLE */
+  h1 {
+    margin-bottom: 18px;
+    color: #333;
+  }
+  
+  /* INPUTS */
+  input {
+    width: 100%;
+    padding: 11px;
+    margin: 7px 0;
+    border-radius: 7px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+  }
+  
+  input:focus {
+    outline: none;
+    border-color: #667eea;
+  }
+  
+  /* BUTTONS */
+  button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 7px;
+    background: #667eea;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  button:hover {
+    background: #556cd6;
+  }
+  
+  /* COPY BUTTON */
+  #copyBtn {
+    background: #4caf50;
+  }
+  
+  #copyBtn:hover {
+    background: #3d9140;
+  }
+  
+  /* CHAT BOX */
+  #chatBox {
+    margin-top: 15px;
+  }
+  
+  /* MESSAGES AREA */
+  #messages {
+    height: 220px;
+    overflow-y: auto;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 10px;
+    margin-bottom: 8px;
+    text-align: left;
+    background: #fafafa;
+  }
+  
+  /* CHAT MESSAGE */
+  .message {
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+  }
+  
+  /* SYSTEM MESSAGE */
+  .system {
+    text-align: center;
+    font-size: 13px;
+    color: #777;
+    font-style: italic;
+    margin: 6px 0;
+  }
+  
+  /* RESPONSIVE (mobile friendly) */
+  @media (max-width: 420px) {
+    .container {
+      width: 95%;
+    }
+  }
+  
